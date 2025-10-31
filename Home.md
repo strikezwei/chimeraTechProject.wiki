@@ -7,8 +7,10 @@
 * Eclipseより軽量で設定が簡単
 * VS Codeは個人学習でのみ使用経験あり
 
-## 2. データベース: Oracle 21c
-## 3. サーバー: Apache Tomcat 10.1.48
-## 4. フロントエンド・バックエンド:
+## 2. データベース
+* Oracle 21c
+## 3. サーバー
+* Apache Tomcat 10.1.48
+## 4. フロントエンド・バックエンド
 * HTML / JavaScript / Vue.js
 * Spring Boot
