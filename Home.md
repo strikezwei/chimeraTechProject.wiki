@@ -10,7 +10,7 @@
 ## 2. データベース
 * Oracle 21c
 ## 3. サーバー
-* Apache Tomcat 10.1.48
+* Spring Boot
 ## 4. フロントエンド・バックエンド
 * HTML / JavaScript / Vue.js
 * Spring Boot
