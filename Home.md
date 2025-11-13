@@ -8,7 +8,7 @@
 * VS Codeは個人学習でのみ使用経験あり
 
 ## 2. データベース
-* Oracle 21c
+* PostgreSQL
 ## 3. サーバー
 * Spring Boot
 ## 4. フロントエンド・バックエンド
